@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Console Pro</title>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <!-- Login Section -->
+    <div id="login-section">
+        <h1>BMI Health System</h1>
+        <p class="subtitle">secure health Access</p>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" required>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+
+            <button type="submit" class="btn">VERIFY ACCESS</button>
+        </form>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard">
+        <div class="header-bar">
+            <h2>Welcome, <span id="userDisplay">User</span></h2>
+            <button class="logout-btn" onclick="location.reload()">Logout</button>
+        </div>
+
+        <div class="dash-layout">
+
+            <!-- Profile -->
+            <div class="profile-card">
+                <h3><i class="fas fa-user-circle"></i> Physical Details</h3>
+
+                <label>Age</label>
+                <input type="number" id="age">
+
+                <label>Height (cm)</label>
+                <input type="number" id="height">
+
+                <label>Weight (kg)</label>
+                <input type="number" id="weight">
+
+                <button class="btn" onclick="calculateHealth()">ANALYZE BIO-DATA</button>
+            </div>
+
+            <!-- Result -->
+            <div class="tool-box">
+                <h3><i class="fas fa-chart-line"></i> BMI Result</h3>
+
+                <div id="resultArea" class="result-area">
+                    <p>Your Calculated BMI</p>
+                    <div class="bmi-value" id="bmiOutput"></div>
+                    <div id="statusBadge" class="status-badge"></div>
+
+                    <p id="suggestionText"></p>
+                </div>
+
+                <div id="emptyState" class="empty">
+                    <i class="fas fa-calculator fa-3x"></i>
+                    <p>Enter details to see analysis</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>

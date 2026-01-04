@@ -1,0 +1,122 @@
+:root {
+    --primary: #00f2ff;
+    --secondary: #7000ff;
+    --glass-bg: rgba(255, 255, 255, 0.07);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: radial-gradient(circle at top right, #1a1a2e, #050505);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Login */
+#login-section {
+    width: 380px;
+    padding: 40px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    text-align: center;
+    border: 1px solid var(--glass-border);
+}
+
+.subtitle {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    color: white;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Dashboard */
+#dashboard {
+    display: none;
+    width: 95%;
+    max-width: 1000px;
+    background: var(--glass-bg);
+    padding: 40px;
+    border-radius: 30px;
+    border: 1px solid var(--glass-border);
+}
+
+.header-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.logout-btn {
+    background: transparent;
+    border: 1px solid red;
+    color: red;
+    padding: 5px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dash-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+}
+
+.profile-card,
+.tool-box {
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+}
+
+.result-area {
+    display: none;
+    text-align: center;
+}
+
+.bmi-value {
+    font-size: 2.5rem;
+    color: var(--primary);
+}
+
+.status-badge {
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin: 10px 0;
+}
+
+.empty {
+    text-align: center;
+    color: #666;
+}
